@@ -1,1 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lokeswari Yaratapalli | Data Analyst Portfolio</title>
+<meta name="description" content="Data Analyst portfolio showcasing Python, SQL, Excel, Power BI, Tableau and Machine Learning projects.">
+<style>
+:root {
+  --navy: #142b4a;
+  --blue: #3478c7;
+  --light: #f4f7fb;
+  --text: #263445;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: Arial, sans-serif;
+  color: var(--text);
+  background: white;
+  line-height: 1.7;
+}
+nav {
+  background: white;
+  padding: 18px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  box-shadow: 0 2px 12px #142b4a12;
+}
+.logo { color: var(--navy); font-size: 20px; font-weight: bold; }
+nav a { color: var(--navy); text-decoration: none; margin-left: 20px; font-size: 14px; }
+nav a:hover { color: var(--blue); }
+.hero {
+  background: linear-gradient(120deg, #142b4a, #285b91);
+  color: white;
+  padding: 105px 8%;
+}
+.hero h1 { font-size: clamp(35px, 6vw, 55px); line-height: 1.2; }
+.hero h2 { color: #b9d9ff; margin: 15px 0; font-size: 25px; }
+.hero p { max-width: 650px; color: #e0eaf5; }
+.btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 12px 23px;
+  border-radius: 7px;
+  background: #fff;
+  color: var(--navy);
+  text-decoration: none;
+  font-weight: bold;
+}
+section { padding: 75px 8%; }
+section:nth-of-type(even) { background: var(--light); }
+.section-title {
+  font-size: 30px;
+  color: var(--navy);
+  margin-bottom: 25px;
+}
+.about { max-width: 850px; }
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.skill {
+  background: #e5effb;
+  color: #214d7e;
+  padding: 9px 17px;
+  border-radius: 6px;
+  font-weight: bold;
+  font-size: 14px;
+}
+.projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 22px;
+}
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 18px #142b4a12;
+  border: 1px solid #e8edf3;
+}
+.card h3 { color: var(--navy); margin-bottom: 12px; }
+.card p { font-size: 14px; margin-bottom: 12px; }
+.tags { color: var(--blue); font-size: 13px; font-weight: bold; }
+.card a { color: var(--blue); text-decoration: none; font-weight: bold; }
+.education-item {
+  background: white;
+  border-left: 4px solid var(--blue);
+  padding: 20px;
+  margin-bottom: 18px;
+  border-radius: 5px;
+}
+.education-item h3 { color: var(--navy); }
+.contact { text-align: center; }
+.contact a { color: var(--blue); text-decoration: none; }
+footer {
+  background: var(--navy);
+  color: white;
+  padding: 25px;
+  text-align: center;
+  font-size: 13px;
+}
+@media(max-width:650px) {
+  nav { flex-direction: column; gap: 12px; }
+  nav a { margin: 0 7px; }
+  .hero { padding: 75px 7%; }
+  section { padding: 55px 7%; }
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">LOKESWARI.</div>
+  <div>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <p>WELCOME TO MY PORTFOLIO</p>
+  <h1>Hi, I'm Lokeswari Yaratapalli.</h1>
+  <h2>Data Analyst | Data Science Enthusiast</h2>
+  <p>
+    I enjoy transforming data into meaningful insights using
+    Python, SQL, Excel, Power BI, Tableau and Machine Learning.
+  </p>
+  <a class="btn" href="#projects">Explore My Projects ↓</a>
+</header>
+
+<section id="about">
+  <h2 class="section-title">About Me</h2>
+  <div class="about">
+    <p>
+      I have an academic background in Computer Science and
+      Data Science, with practical experience in data analysis,
+      machine learning, predictive modelling and data visualisation.
+      I enjoy solving problems, exploring datasets and communicating
+      insights through data-driven solutions.
+    </p>
+  </div>
+</section>
+
+<section id="skills">
+  <h2 class="section-title">Technical Skills</h2>
+  <div class="skills">
+    <span class="skill">Python</span>
+    <span class="skill">SQL</span>
+    <span class="skill">Microsoft Excel</span>
+    <span class="skill">Power BI</span>
+    <span class="skill">Tableau</span>
+    <span class="skill">Pandas</span>
+    <span class="skill">NumPy</span>
+    <span class="skill">Matplotlib</span>
+    <span class="skill">Scikit-learn</span>
+    <span class="skill">TensorFlow</span>
+    <span class="skill">Machine Learning</span>
+    <span class="skill">Data Visualisation</span>
+  </div>
+</section>
+
+<section id="projects">
+  <h2 class="section-title">Featured Projects</h2>
+  <div class="projects">
+
+    <div class="card">
+      <h3>Movie Box Office Revenue Prediction</h3>
+      <p>
+        Developed machine learning models using TMDB movie data
+        to predict box office revenue based on budget, runtime,
+        genre, popularity and audience ratings. Gradient Boosting
+        achieved the best model performance.
+      </p>
+      <p class="tags">Python · Pandas · Scikit-learn · ML</p>
+      <a href="https://github.com/sriloki4887?tab=repositories" target="_blank">View on GitHub →</a>
+    </div>
+
+    <div class="card">
+      <h3>Transfer Learning for Image Classification</h3>
+      <p>
+        Built an image classification model using EfficientNetB0
+        and the Reduced CIFAR-10 dataset. Achieved 95.4% test
+        accuracy through transfer learning and fine-tuning.
+      </p>
+      <p class="tags">Python · TensorFlow · EfficientNetB0</p>
+      <a href="https://github.com/sriloki4887/transfer-learning-image-classification" target="_blank">View on GitHub →</a>
+    </div>
+
+    <div class="card">
+      <h3>German Electricity Demand Forecasting</h3>
+      <p>
+        Developed time-series forecasting models to analyse
+        and predict German electricity demand using historical
+        load and additional features.
+      </p>
+      <p class="tags">Python · SARIMA · LSTM · Forecasting</p>
+      <a href="https://github.com/sriloki4887?tab=repositories" target="_blank">View on GitHub →</a>
+    </div>
+
+  </div>
+</section>
+
+<section id="education">
+  <h2 class="section-title">Education</h2>
+  <div class="education-item">
+    <h3>MSc Data Science</h3>
+    <p>University of Hertfordshire</p>
+    <p>Dissertation: Predicting Movie Box Office Revenue Using Machine Learning.</p>
+  </div>
+  <div class="education-item">
+    <h3>Bachelor's Degree – Computer Science Engineering</h3>
+    <p>Computer Science Engineering</p>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2 class="section-title">Let's Connect</h2>
+  <p>I'm interested in Junior Data Analyst and Data Analyst opportunities.</p>
+  <p style="margin-top:15px;">
+    GitHub:
+    <a href="https://github.com/sriloki4887" target="_blank">sriloki4887</a>
+  </p>
+  <p>LinkedIn: Add your LinkedIn profile URL</p>
+  <p>Email: Add your professional email address</p>
+</section>
+
+<footer>
+  © 2026 Lokeswari Yaratapalli | Data Analyst Portfolio
+</footer>
+
+</body>
+</html>
 
